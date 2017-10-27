@@ -7,7 +7,7 @@ Such as Project A has deploy to cloud, and this url of this project in cloud is 
 3. New it.
 
 
-jQuery.sap.registerResourcePath("com/sap/ec/communicationphone", "https://ld3923.wdf.sap.corp:51060/webapp");
+              jQuery.sap.registerResourcePath("com/sap/ec/communicationphone", "https://ld3923.wdf.sap.corp:51060/webapp");
 			try {
 
 				jQuery.sap.require("com.sap.ec.communicationphone.Component");
